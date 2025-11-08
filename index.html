@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blackjack - Card Counting Practice</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <div class="header">
+            <h1>Blackjack</h1>
+            <div class="deck-info">
+                <div class="info-item">
+                    <span class="label">Cards Remaining:</span>
+                    <span class="value" id="cardsRemaining">312</span>
+                </div>
+                <div class="info-item">
+                    <span class="label">Decks:</span>
+                    <span class="value" id="deckCount">6</span>
+                </div>
+                <div class="info-item">
+                    <span class="label">Penetration:</span>
+                    <span class="value" id="penetration">0%</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Game Table -->
+        <div class="game-table">
+            <!-- Dealer Section -->
+            <div class="dealer-section">
+                <div class="dealer-info">
+                    <h2>Dealer</h2>
+                    <div class="score" id="dealerScore"></div>
+                </div>
+                <div class="cards-container" id="dealerCards"></div>
+            </div>
+
+            <!-- Player Section -->
+            <div class="player-section">
+                <div class="player-info">
+                    <h2>Player</h2>
+                    <div class="score" id="playerScore"></div>
+                </div>
+                <div class="cards-container" id="playerCards"></div>
+            </div>
+
+            <!-- Balance Display -->
+            <div class="balance-section">
+                <div class="balance">
+                    <span class="label">Balance:</span>
+                    <span class="value" id="balance">$1000</span>
+                </div>
+                <div class="current-bet">
+                    <span class="label">Bet:</span>
+                    <span class="value" id="currentBet">$0</span>
+                </div>
+            </div>
+
+            <!-- Message Display -->
+            <div class="message" id="message"></div>
+
+            <!-- Action Buttons -->
+            <div class="actions" id="actionButtons">
+                <button class="btn btn-primary" id="hitBtn" disabled>Hit</button>
+                <button class="btn btn-primary" id="standBtn" disabled>Stand</button>
+                <button class="btn btn-secondary" id="doubleBtn" disabled>Double</button>
+                <button class="btn btn-secondary" id="splitBtn" disabled>Split</button>
+            </div>
+
+            <!-- Betting Section -->
+            <div class="betting-section" id="bettingSection">
+                <div class="chips">
+                    <div class="chip chip-1" data-value="1">
+                        <span>$1</span>
+                    </div>
+                    <div class="chip chip-5" data-value="5">
+                        <span>$5</span>
+                    </div>
+                    <div class="chip chip-25" data-value="25">
+                        <span>$25</span>
+                    </div>
+                    <div class="chip chip-100" data-value="100">
+                        <span>$100</span>
+                    </div>
+                    <div class="chip chip-500" data-value="500">
+                        <span>$500</span>
+                    </div>
+                </div>
+                <div class="betting-actions">
+                    <button class="btn btn-warning" id="clearBetBtn">Clear Bet</button>
+                    <button class="btn btn-success" id="dealBtn" disabled>Deal</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Card Counter Helper (Optional - can be hidden) -->
+        <div class="card-counter">
+            <h3>Card Counter Helper</h3>
+            <div class="counter-stats">
+                <div class="stat">
+                    <span class="label">Running Count:</span>
+                    <span class="value" id="runningCount">0</span>
+                </div>
+                <div class="stat">
+                    <span class="label">True Count:</span>
+                    <span class="value" id="trueCount">0.0</span>
+                </div>
+            </div>
+            <button class="btn btn-info btn-small" id="toggleCounter">Hide Counter</button>
+        </div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
