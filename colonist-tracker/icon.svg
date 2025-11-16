@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <rect width="128" height="128" rx="24" fill="#4CAF50"/>
+  <g transform="translate(24, 24)">
+    <!-- 骰子1 -->
+    <rect x="0" y="0" width="35" height="35" rx="6" fill="white" stroke="#2c3e50" stroke-width="2"/>
+    <circle cx="17.5" cy="10" r="3.5" fill="#2c3e50"/>
+    <circle cx="10" cy="17.5" r="3.5" fill="#2c3e50"/>
+    <circle cx="25" cy="17.5" r="3.5" fill="#2c3e50"/>
+    <circle cx="10" cy="25" r="3.5" fill="#2c3e50"/>
+    <circle cx="25" cy="25" r="3.5" fill="#2c3e50"/>
+
+    <!-- 骰子2 -->
+    <rect x="45" y="45" width="35" height="35" rx="6" fill="white" stroke="#2c3e50" stroke-width="2"/>
+    <circle cx="57.5" cy="57.5" r="3.5" fill="#2c3e50"/>
+    <circle cx="67.5" cy="57.5" r="3.5" fill="#2c3e50"/>
+    <circle cx="57.5" cy="67.5" r="3.5" fill="#2c3e50"/>
+    <circle cx="67.5" cy="67.5" r="3.5" fill="#2c3e50"/>
+  </g>
+
+  <!-- 統計圖示 -->
+  <g transform="translate(80, 95)">
+    <path d="M 0 0 L 40 0 L 40 3 L 0 3 Z" fill="white" opacity="0.8"/>
+    <rect x="2" y="-12" width="6" height="12" fill="white" opacity="0.9"/>
+    <rect x="10" y="-18" width="6" height="18" fill="white" opacity="0.9"/>
+    <rect x="18" y="-8" width="6" height="8" fill="white" opacity="0.9"/>
+    <rect x="26" y="-15" width="6" height="15" fill="white" opacity="0.9"/>
+    <rect x="34" y="-10" width="6" height="10" fill="white" opacity="0.9"/>
+  </g>
+</svg>

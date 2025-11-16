@@ -1,0 +1,46 @@
+{
+  "manifest_version": 3,
+  "name": "Colonist.io 骰子與資源追蹤器",
+  "version": "1.0.0",
+  "description": "追蹤 colonist.io 遊戲中的骰子統計與對手資源",
+
+  "permissions": [
+    "storage",
+    "activeTab"
+  ],
+
+  "host_permissions": [
+    "https://colonist.io/*"
+  ],
+
+  "content_scripts": [
+    {
+      "matches": ["https://colonist.io/*"],
+      "js": ["content.js"],
+      "css": ["styles.css"],
+      "run_at": "document_end"
+    }
+  ],
+
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icon16.png",
+      "48": "icon48.png",
+      "128": "icon128.png"
+    }
+  },
+
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  },
+
+  "web_accessible_resources": [
+    {
+      "resources": ["injected.js"],
+      "matches": ["https://colonist.io/*"]
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Colonist.io 追蹤器</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>🎲 骰子統計</h1>
+      <button id="resetBtn" class="btn-reset">重置</button>
+    </header>
+
+    <div class="summary">
+      <div class="stat-card">
+        <div class="stat-label">總骰數</div>
+        <div class="stat-value" id="totalRolls">0</div>
+      </div>
+    </div>
+
+    <div class="dice-stats" id="diceStats">
+      <!-- 動態生成 -->
+    </div>
+
+    <div class="chart-container">
+      <canvas id="chart" width="300" height="150"></canvas>
+    </div>
+
+    <div class="history-section">
+      <h3>最近記錄</h3>
+      <div id="history" class="history-list">
+        <!-- 動態生成 -->
+      </div>
+    </div>
+
+    <hr>
+
+    <div class="resources-section">
+      <h2>📦 對手資源 (進階功能)</h2>
+      <div id="resources" class="resources-list">
+        <p class="info-text">
+          此功能需要根據實際遊戲介面調整。<br>
+          請在瀏覽器 Console 中使用除錯工具。
+        </p>
+      </div>
+    </div>
+
+    <footer>
+      <div class="debug-info">
+        <details>
+          <summary>🛠️ 除錯工具</summary>
+          <div class="debug-content">
+            <p>在瀏覽器 Console (F12) 中執行：</p>
+            <code>scanForDice()</code> - 掃描頁面中的骰子<br>
+            <code>testSelector('.your-selector')</code> - 測試選擇器<br>
+            <code>resetDiceStats()</code> - 重置統計
+          </div>
+        </details>
+      </div>
+    </footer>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
